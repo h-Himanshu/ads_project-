@@ -1,0 +1,74 @@
+{
+  "num_topics": 5,
+  "coherence_c_v": 0.44729666197207296,
+  "coherence_search": {},
+  "topics_top_words": {
+    "0": [
+      "sound_quality",
+      "smell",
+      "small",
+      "work",
+      "battery",
+      "long",
+      "accurate",
+      "item",
+      "don",
+      "cute"
+    ],
+    "1": [
+      "product",
+      "price",
+      "quality",
+      "works",
+      "got",
+      "really",
+      "time",
+      "use",
+      "working",
+      "buy"
+    ],
+    "2": [
+      "service",
+      "products",
+      "condition",
+      "perfume",
+      "color",
+      "colour",
+      "seller",
+      "bottle",
+      "came",
+      "broken"
+    ],
+    "3": [
+      "ramro",
+      "saman",
+      "thikai",
+      "weight",
+      "thik",
+      "hunxa",
+      "xaina",
+      "raixa",
+      "price_anusar",
+      "lagyo"
+    ],
+    "4": [
+      "useful",
+      "value_money",
+      "charge",
+      "dami",
+      "keyboard",
+      "guys",
+      "fully",
+      "hrs",
+      "gaming",
+      "try"
+    ]
+  },
+  "reviews_per_topic": {
+    "0": 858,
+    "1": 6530,
+    "2": 267,
+    "3": 1852,
+    "4": 439
+  }
+}

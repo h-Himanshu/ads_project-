@@ -1,3 +1,23 @@
+"""Tools for hand-labelling reviews (gold labels).
+
+Star ratings are noisy labels (a 5-star review can say "worst, don't buy"), so a
+part of the data is labelled by people who read the TEXT.
+
+1) Create one sheet per annotator (they do not see the stars). The first
+   `--overlap` reviews are the same for everybody, to measure agreement:
+       python src/annotation_tools.py make-sheets --annotators Bikash Himanshu Sumin
+
+2) Everybody fills the `label` column with negative / neutral / positive.
+
+3) Agreement between annotators (Cohen's kappa) - report this number:
+       python src/annotation_tools.py kappa --sheets data/annotation_Bikash.csv data/annotation_Himanshu.csv
+
+4) Write the final labels into the dataset as a `gold_sentiment` column:
+       python src/annotation_tools.py merge --sheets data/annotation_*.csv
+
+Reviews are identified by a hash of Product + Review text, so shuffling the
+dataset later does not break anything.
+"""
 
 import argparse
 import glob

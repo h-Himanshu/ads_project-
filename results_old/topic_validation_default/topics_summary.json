@@ -1,0 +1,74 @@
+{
+  "num_topics": 5,
+  "coherence_c_v": 0.362197170395311,
+  "coherence_search": {},
+  "topics_top_words": {
+    "0": [
+      "product",
+      "quality",
+      "buy",
+      "packaging",
+      "got",
+      "just",
+      "expected",
+      "speed",
+      "time",
+      "order"
+    ],
+    "1": [
+      "quality",
+      "guitar",
+      "product",
+      "according_price",
+      "looks",
+      "got",
+      "used",
+      "sound",
+      "really",
+      "cute"
+    ],
+    "2": [
+      "works",
+      "hair",
+      "trigger",
+      "using",
+      "dami",
+      "thikai",
+      "use",
+      "let",
+      "watch",
+      "battery"
+    ],
+    "3": [
+      "ramro",
+      "delivery",
+      "saman",
+      "quality",
+      "xaina",
+      "hunxa",
+      "ramrai",
+      "raixa",
+      "thik",
+      "thikai"
+    ],
+    "4": [
+      "price",
+      "product",
+      "working",
+      "really",
+      "worth",
+      "daraz",
+      "affordable",
+      "quality",
+      "delivery",
+      "seller"
+    ]
+  },
+  "reviews_per_topic": {
+    "0": 1071,
+    "1": 517,
+    "2": 320,
+    "3": 820,
+    "4": 789
+  }
+}

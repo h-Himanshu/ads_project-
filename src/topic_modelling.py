@@ -1,4 +1,19 @@
+"""LDA topic modelling of the reviews, and topic-vs-sentiment analysis.
 
+    python src/topic_modelling.py                         # all reviews, k chosen by coherence (3-10)
+    python src/topic_modelling.py --num-topics 6          # force k
+    python src/topic_modelling.py --per-category          # also one model per product category
+    python src/topic_modelling.py --category Electronics  # one category only
+
+How it differs from the first version
+  * apostrophes are handled ("don't" no longer leaves the word "don")
+  * romanized-Nepali opinion words and generic words are removed, so topics are
+    less about the language ("ramro, thikai, hunxa") or about nothing ("product, got")
+  * the model is trained on unique reviews with enough words, but EVERY review
+    still gets a topic (reviews with no usable word get topic -1, not dropped)
+  * k is searched from 3 to 10 using c_v coherence
+  * a model can be trained for one product category only (topics are cleaner)
+"""
 
 import argparse
 import json
@@ -7,7 +22,7 @@ from pathlib import Path
 
 import matplotlib
 
-matplotlib.use("Agg")           
+matplotlib.use("Agg")           # draw into image files only, no window
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
@@ -18,7 +33,7 @@ from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS
 
 try:
     from gensim.models.phrases import FrozenPhrases as Phraser
-except ImportError:                                 
+except ImportError:                                   # older gensim
     from gensim.models.phrases import Phraser
 
 from data_loader import (
@@ -33,12 +48,17 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_DATA = PROJECT_ROOT / "data" / "review_dataset.csv"
 DEFAULT_OUTPUT_DIR = PROJECT_ROOT / "results" / "review_dataset_topic_results"
 
-
+# ----------------------------------------------------------------------------
+# Stopwords. Words that carry no TOPIC meaning. (Negations and opinion words are
+# kept for sentiment, but removed here because they appear in every topic.)
+# EXTEND THESE LISTS after looking at your results, or put one word per line in
+# data/extra_stopwords.txt.
+# ----------------------------------------------------------------------------
 try:
     from nltk.corpus import stopwords as _nltk_stopwords
     ENGLISH_STOPWORDS = set(_nltk_stopwords.words("english"))
     STOPWORD_SOURCE = "NLTK"
-except Exception:                                      
+except Exception:                                      # package or corpus missing
     ENGLISH_STOPWORDS = set(ENGLISH_STOP_WORDS)
     STOPWORD_SOURCE = "scikit-learn"
 

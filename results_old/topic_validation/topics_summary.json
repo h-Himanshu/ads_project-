@@ -1,0 +1,74 @@
+{
+  "num_topics": 5,
+  "coherence_c_v": 0.31836340783094286,
+  "coherence_search": {},
+  "topics_top_words": {
+    "0": [
+      "sound",
+      "looks",
+      "according_price",
+      "buy",
+      "sound_quality",
+      "budget",
+      "mouse",
+      "fast",
+      "working",
+      "charge"
+    ],
+    "1": [
+      "ramro",
+      "price",
+      "quality",
+      "mouse",
+      "battery_backup",
+      "thik",
+      "thikai",
+      "item",
+      "ramrai",
+      "babal"
+    ],
+    "2": [
+      "product",
+      "charge",
+      "expected",
+      "quality",
+      "raixa",
+      "dami",
+      "keyboard",
+      "ramro",
+      "battery",
+      "lagyo"
+    ],
+    "3": [
+      "product",
+      "price",
+      "really",
+      "working",
+      "just",
+      "works",
+      "quality",
+      "got",
+      "buy",
+      "value_money"
+    ],
+    "4": [
+      "charge",
+      "power_bank",
+      "thikai",
+      "charging",
+      "quality",
+      "didn",
+      "small",
+      "bata",
+      "sound",
+      "price_anusar"
+    ]
+  },
+  "reviews_per_topic": {
+    "0": 288,
+    "1": 295,
+    "2": 307,
+    "3": 567,
+    "4": 191
+  }
+}
