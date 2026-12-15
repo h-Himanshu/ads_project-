@@ -1,17 +1,4 @@
-"""Read the review CSV, clean the text and prepare the sentiment labels.
 
-Used by every other script, so the cleaning rules live in ONE place.
-
-Labels
-------
-* If the CSV has a `sentiment` column, it is used.
-* Otherwise the label is derived from `Product_rating`
-  (1-2 negative, 3 neutral, 4-5 positive). This replaces the old
-  add_sentiment_from_rating.py script.
-* If the CSV also has a `gold_sentiment` column (labels written by people who
-  read the review text), those labels replace the star-derived ones for the
-  rows that have them. Run `annotation_tools.py` to create that column.
-"""
 
 import re
 import unicodedata

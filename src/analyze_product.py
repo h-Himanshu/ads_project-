@@ -1,16 +1,4 @@
-"""Sentiment and topic analysis of ONE product, one category, or all reviews.
 
-Needs a CSV that has sentiment and topic columns. Create it with:
-    python src/predict_sentiment.py --csv data/review_dataset.csv --model logistic_regression
-    python src/predict_topic.py --csv data/review_dataset_with_sentiment.csv
-and then:
-    python src/analyze_product.py --list
-    python src/analyze_product.py --product "Green Pulse ANC Earbuds"
-    python src/analyze_product.py --category Electronics
-    python src/analyze_product.py                      # all reviews
-
-Writes charts (PNG), tables (CSV) and example reviews to results/product_analysis/<name>/.
-"""
 
 import argparse
 import re

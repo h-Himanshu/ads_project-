@@ -1,16 +1,4 @@
-"""Convert a file of Devanagari words into English-letter spellings.
 
-The input file has one Nepali word per line.
-The output file has the English-letter spelling of each word, on the same line
-number, so line 5 of the output belongs to line 5 of the input.
-
-Run from the project root:
-    python src/romanize_file.py
-    python src/romanize_file.py --input data/NepaliStopWords.txt --output data/NepaliStopWords_romanized.txt
-
-Needs one package:
-    uv pip install indic-transliteration
-"""
 
 import argparse
 import unicodedata

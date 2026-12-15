@@ -1,12 +1,4 @@
-"""Predict the sentiment of new reviews with the saved models.
 
-    python src/predict_sentiment.py "battery backup is good but charger is slow"
-    python src/predict_sentiment.py --csv data/review_dataset.csv --model logistic_regression
-    python src/predict_sentiment.py --csv data/review_dataset.csv --model xlm_roberta
-
-The CSV mode adds a `predicted_sentiment` column. Feed that file to
-predict_topic.py and then analyze_product.py to analyse a particular product.
-"""
 
 import argparse
 from pathlib import Path

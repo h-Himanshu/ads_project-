@@ -1,12 +1,4 @@
-"""XLM-RoBERTa transformer model for sentiment classification.
 
-Differences from a plain fine-tune (they address the problems seen in the
-first results, where the model never predicted "neutral"):
-  * class-weighted loss, so minority classes count more
-  * the best epoch is chosen on the VALIDATION set (macro-F1), not the test set
-  * dynamic padding and max_length 128 (faster, reviews are short)
-  * several random seeds can be run and reported as mean +- std
-"""
 
 import dataclasses
 import shutil

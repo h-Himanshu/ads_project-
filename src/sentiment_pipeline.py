@@ -1,12 +1,4 @@
-"""Run the complete sentiment classification experiment.
 
-    python src/sentiment_pipeline.py
-    python src/sentiment_pipeline.py --epochs 5 --seeds 42 43 44
-    python src/sentiment_pipeline.py --skip-transformer          # classical models only
-
-Steps: load + clean -> 80/10/10 stratified split -> majority baseline ->
-classical models -> XLM-R -> save metrics, comparison table and test predictions.
-"""
 
 import argparse
 import json

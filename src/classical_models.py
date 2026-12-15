@@ -1,10 +1,4 @@
-"""Classical machine-learning models for sentiment classification.
 
-TF-IDF features (words + character n-grams) with Logistic Regression and a
-Linear SVM. Character n-grams help with the many spellings of romanized Nepali.
-The regularisation strength C is chosen by cross-validation on the TRAINING
-data only, so the test set is never used for tuning.
-"""
 
 from pathlib import Path
 
